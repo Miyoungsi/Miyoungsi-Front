@@ -1,5 +1,6 @@
 # Miyoungsi-Front 폴더 및 파일 구조
 
+```
 my-visual-novel-app/
 ├── public/
 │   ├── audio/              # BGM, SE(효과음), 캐릭터 Voice 파일
@@ -66,3 +67,4 @@ my-visual-novel-app/
 ├── tailwind.config.ts
 ├── tsconfig.json
 └── package.json
+```
